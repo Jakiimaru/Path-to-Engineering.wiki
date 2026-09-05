@@ -1,5 +1,7 @@
 9/4/26
 
+Backup Battery LED Circuit. The failure and success.
+
 I ran into my first failure today.
 
 I decided to tackle a challenge today, I took a shot at trying to sketch out a circuit with an LED and a battery with another acting as a backup battery when the main one is disconnected. While in school during some free time in class I decided to sketch a schematic.
