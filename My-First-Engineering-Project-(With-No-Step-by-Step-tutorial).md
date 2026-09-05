@@ -10,7 +10,7 @@ I decided to tackle a challenge today, I took a shot at trying to sketch out a c
 
 This is the photo of the schematic I made in school. My hypothesis was that the capacitor would suck in electrons and no current would flow throught the backup battery area but when you disconnect the switch the capacitor would let power from the backup battery flow smoothly.
 
-I learnt after getting back home and converting that sketch into a virtiual simulator, that it wasn't correct. It was so annoying trying to fix that failed schematics without using a diode. Until I did some research on a component I haven't learnt until now called diodes which act as a one way road for electrons. It made the challenge much easier.
+I learnt after getting back home and converting that sketch into a virtiual simulator, that it wasn't correct. It was so annoying trying to fix that failed schematic without using a diode. Until I did some research on a component I haven't learnt until now called diodes which act as a one way road for electrons. It made the challenge much easier.
 
 <img width="505" height="362" alt="Falstad Successful Project" src="https://github.com/user-attachments/assets/888f00f2-4bca-46e9-9d9a-b0e7303ad967" />
 
