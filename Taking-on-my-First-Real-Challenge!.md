@@ -14,4 +14,4 @@ Today on 9/7/2026, I will be taking on my first major challenge project. Buildin
 ***
 
 
-**I realized this is a massive project for a begineer of 20 days to tackle so I am going to have to break this up. Starting with making a single 7-segment display count from 1-9**
+**I realized this is a massive project for a begineer of 20 days to tackle so I am going to have to break this up into multiple segments. Starting with making a single 7-segment display count from 1-9**
