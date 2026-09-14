@@ -1,0 +1,1 @@
+Today was my birthday (Sept 13, 2026) and I finally got my arduino. I can start making physical projects which is a huge step. Im not just doing theory but I am doing it in real life too.
