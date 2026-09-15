@@ -1,1 +1,1 @@
-Today was my birthday (Sept 13, 2026) and I finally got my arduino. I can start making physical projects which is a huge step. Im not just doing theory but I am doing it in real life too.
+Today was my birthday (Sept 13, 2026) and I finally got my arduino. I can start making physical projects which is a huge step. Im not just doing theory but I am doing it in real life too. I also got a desk, I feel much more productive compared to when I was working on virutal projects on my bed.
