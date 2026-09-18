@@ -1,0 +1,1 @@
+I did the spaceship project in the arduino project book. I finished the project and modified it to my own project heavily inspired by the original project, I ran into a lot of errors in my code, C++ is pretty hard. Anyways I had my first project done.
