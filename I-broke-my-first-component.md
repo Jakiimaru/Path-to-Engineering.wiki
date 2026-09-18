@@ -1,0 +1,1 @@
+## I was doing the third project in the arduino book named the chill-o-meter and put the TMP36 backwards. I totally fried it and burnt my finger!
