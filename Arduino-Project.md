@@ -4,3 +4,4 @@
 9/23/26: I've set up the hardware and the setup code. I'm leaving all the coding logic for tomorrow since it will be a challenge.
 
 9/24/26: Writing the coding logic. Running into some bugs
+         Finished the project! I had an idea of expanding that project into a volume slider.
